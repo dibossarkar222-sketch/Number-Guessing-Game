@@ -1,0 +1,6 @@
+1. Make a code for guessing game using java
+2. Using AI transform the code into html 
+3. Then Using the "Netlify" upload your html 
+4. Netlify will create a public link 
+5. Just click the link and boom !
+6. Site is ready.👍
